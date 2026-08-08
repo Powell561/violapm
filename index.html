@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viola Property Management LLC | Turnkey Real Estate & Property Services</title>
+  <meta name="description" content="Viola Property Management LLC is a wholly owned subsidiary of QuickWiz LLC offering turnkey residential management, short-term Airbnb hosting, 24/7 maintenance, and turnover cleaning services.">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Viola Property Management LLC | QuickWiz Subsidiary">
+  <meta property="og:description" content="Turnkey residential leasing, Airbnb management, 24/7 maintenance repairs, and turnover cleaning under QuickWiz LLC.">
+  <meta property="og:image" content="hero.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+</head>
+<body>
+
+  <!-- Ambient Glow Background Orbs -->
+  <div class="ambient-glow">
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+    <div class="glow-orb glow-orb-3"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo">
+        <img src="logo.jpg" alt="Viola Property Management Logo">
+        <div class="brand-title">
+          <span>Viola</span>
+          <span class="brand-subtitle">Property Management</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#divisions">3 Divisions</a></li>
+        <li><a href="#estimator">Yield Calculator</a></li>
+        <li><a href="#listings">Properties</a></li>
+        <li><a href="#portal">Owner Portal</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">☀️</button>
+        <button class="btn btn-primary btn-open-modal">Get Proposal</button>
+        <button class="mobile-toggle" aria-label="Toggle Navigation Menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge badge-gold">
+          🏛️ Wholly Owned Subsidiary of QuickWiz LLC
+        </div>
+        <h1>Viola Property Management LLC: <span class="gradient-text">Turnkey Real Estate & Asset Services.</span></h1>
+        <p class="hero-subtitle">
+          Maximizing investment yield and preserving real estate value across three integrated divisions: long-term residential leasing, short-term Airbnb management, 24/7 property repairs, and rapid turnover sanitation.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#estimator" class="btn btn-primary">
+            Calculate Management Yield
+            <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+          <a href="#listings" class="btn btn-secondary">
+            Explore Managed Properties
+          </a>
+        </div>
+
+        <div class="hero-stats-strip">
+          <div class="stat-card">
+            <span class="stat-number">$24M+</span>
+            <span class="stat-label">Real Estate Managed</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">99.4%</span>
+            <span class="stat-label">Average Occupancy</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Emergency Dispatch</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-main-card">
+          <div class="hero-image-wrapper">
+            <img src="hero.jpg" alt="Luxury Real Estate Managed by Viola Property Management">
+            <div class="hero-badge-overlay">
+              <span class="pulse-dot"></span>
+              Live Asset Dashboard
+            </div>
+          </div>
+
+          <div class="hero-card-divisions">
+            <div class="division-mini-item">
+              <div class="mini-item-left">
+                <div class="mini-icon" style="background:rgba(16,185,129,0.15); color:var(--accent-emerald-light);">🔑</div>
+                <div class="mini-details">
+                  <h5>Viola Manage</h5>
+                  <p>Residential & Airbnb Operations</p>
+                </div>
+              </div>
+              <span class="badge badge-emerald">ACTIVE</span>
+            </div>
+
+            <div class="division-mini-item">
+              <div class="mini-item-left">
+                <div class="mini-icon" style="background:rgba(2,132,199,0.15); color:var(--accent-blue-light);">🛠️</div>
+                <div class="mini-details">
+                  <h5>Viola Maintain</h5>
+                  <p>Repairs & Preventive Maintenance</p>
+                </div>
+              </div>
+              <span class="badge badge-blue">ONLINE</span>
+            </div>
+
+            <div class="division-mini-item">
+              <div class="mini-item-left">
+                <div class="mini-icon" style="background:rgba(245,158,11,0.15); color:var(--accent-gold-light);">✨</div>
+                <div class="mini-details">
+                  <h5>Viola Clean</h5>
+                  <p>Janitorial & Airbnb Turnover</p>
+                </div>
+              </div>
+              <span class="badge badge-gold">SCHEDULED</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Specialized Service Divisions -->
+  <section id="divisions" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge badge-emerald">Integrated Ecosystem</div>
+        <h2>Our 3 Specialized Service Divisions</h2>
+        <p>Providing seamless, end-to-end real estate asset management for property owners and real estate investors.</p>
+      </div>
+
+      <div class="divisions-grid">
+        <!-- Division 1: Viola Manage -->
+        <div class="division-card division-card-manage">
+          <div class="division-card-header">
+            <div class="division-icon-box division-icon-manage">🔑</div>
+            <h3>Viola Manage</h3>
+            <div class="division-tagline">Residential & Airbnb Management</div>
+          </div>
+          <p>Complete property management for long-term residential rentals and short-term Airbnb vacation rentals. We optimize occupancy and handle guest/tenant communication.</p>
+          <ul class="division-features">
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Rigorous Tenant Screening & Background Checks</span>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Dynamic Pricing & 24/7 Airbnb Guest Concierge</span>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Automated Monthly Rent Collection & Direct Deposits</span>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Legal Lease Agreements & Eviction Guarantee</span>
+            </li>
+          </ul>
+          <button class="btn btn-secondary btn-open-modal" style="width:100%;">Inquire About Leasing</button>
+        </div>
+
+        <!-- Division 2: Viola Maintain -->
+        <div class="division-card division-card-maintain">
+          <div class="division-card-header">
+            <div class="division-icon-box division-icon-maintain">🛠️</div>
+            <h3>Viola Maintain</h3>
+            <div class="division-tagline">Repairs & Property Inspections</div>
+          </div>
+          <p>Protecting real estate asset value through 24/7 emergency repair response, routine inspections, licensed contractor management, and move-out turnover prep.</p>
+          <ul class="division-features">
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>24/7 Emergency Repairs & On-Call Tech Dispatch</span>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Routine HVAC, Plumbing & Electrical Maintenance</span>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Vetted & Insured Licensed Contractor Network</span>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Digital Move-In / Move-Out Inspection Reports</span>
+            </li>
+          </ul>
+          <button class="btn btn-secondary btn-open-modal" style="width:100%;">Schedule Maintenance</button>
+        </div>
+
+        <!-- Division 3: Viola Clean -->
+        <div class="division-card division-card-clean">
+          <div class="division-card-header">
+            <div class="division-icon-box division-icon-clean">✨</div>
+            <h3>Viola Clean</h3>
+            <div class="division-tagline">Janitorial & Turnover Cleaning</div>
+          </div>
+          <p>Professional cleaning services for residential properties, rapid Airbnb turnover turnarounds, deep move-in/move-out sanitation, and commercial janitorial care.</p>
+          <ul class="division-features">
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Same-Day Rapid Airbnb & Vacation Rental Turnover</span>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Hospital-Grade Deep Move-In / Out Sanitation</span>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Linen Washing, Restocking & Amenities Supply</span>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>Post-Renovation & Commercial Janitorial Cleans</span>
+            </li>
+          </ul>
+          <button class="btn btn-secondary btn-open-modal" style="width:100%;">Book Turnover Clean</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Management Fee & Revenue Estimator -->
+  <section id="estimator" class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge badge-gold">Owner ROI Tool</div>
+        <h2>Management Fee & Yield Estimator</h2>
+        <p>See how much net income your property portfolio can generate under Viola Property Management.</p>
+      </div>
+
+      <div class="estimator-card">
+        <div class="estimator-inputs">
+          <div class="form-group-range">
+            <div class="range-header">
+              <label for="rent-slider">Average Monthly Rent per Unit</label>
+              <span id="rent-display" class="range-value-display">$3,500/mo</span>
+            </div>
+            <input type="range" id="rent-slider" min="1000" max="10000" step="100" value="3500">
+          </div>
+
+          <div class="form-group-range">
+            <div class="range-header">
+              <label for="units-slider">Number of Properties / Units</label>
+              <span id="units-display" class="range-value-display">2 Properties</span>
+            </div>
+            <input type="range" id="units-slider" min="1" max="50" step="1" value="2">
+          </div>
+
+          <div class="form-group">
+            <label>Select Management Plan Tier</label>
+            <div class="service-tier-selector">
+              <div class="tier-option selected" data-rate="0.08">
+                <span class="tier-title">Full Residential</span>
+                <span class="tier-rate">8% Fee</span>
+              </div>
+              <div class="tier-option" data-rate="0.15">
+                <span class="tier-title">Airbnb / Vacation</span>
+                <span class="tier-rate">15% Fee</span>
+              </div>
+              <div class="tier-option" data-rate="0.05">
+                <span class="tier-title">Maintain Only</span>
+                <span class="tier-rate">5% Fee</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="estimator-outputs">
+          <div class="output-row">
+            <span>Est. Annual Gross Revenue</span>
+            <span id="calc-gross" style="font-weight:700;">$84,000</span>
+          </div>
+          <div class="output-row">
+            <span>Viola Management Fee</span>
+            <span id="calc-fee" style="font-weight:700; color:var(--accent-gold-light);">$6,720</span>
+          </div>
+          <div style="padding-top: 1rem; border-top: 1px solid var(--border-color);">
+            <span style="font-size:0.85rem; color:var(--text-muted); text-transform:uppercase; font-weight:600; letter-spacing:0.05em;">Est. Annual Net Profit to Owner</span>
+            <div id="calc-net" class="output-value-large">$77,280</div>
+          </div>
+          <button class="btn btn-primary btn-open-modal" style="width:100%; margin-top:0.5rem;">
+            Claim Custom Proposal
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable Property Showcase -->
+  <section id="listings" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge badge-blue">Real Estate Portfolio</div>
+        <h2>Featured Managed Properties</h2>
+        <p>Explore a sample of residential and vacation rental assets maintained by Viola Property Management.</p>
+      </div>
+
+      <div class="listings-filter">
+        <button class="filter-btn active" data-filter="all">All Properties</button>
+        <button class="filter-btn" data-filter="long-term">Long-Term Residential</button>
+        <button class="filter-btn" data-filter="airbnb">Airbnb Vacation</button>
+        <button class="filter-btn" data-filter="commercial">Commercial / Townhomes</button>
+      </div>
+
+      <div class="listings-grid">
+        <!-- Property 1 -->
+        <div class="property-card" data-category="airbnb">
+          <div class="property-thumb">
+            <img src="prop1.jpg" alt="Coastal Luxury Villa">
+            <span class="property-status-tag">🔑 Managed Airbnb</span>
+          </div>
+          <div class="property-body">
+            <div class="property-price">$6,500 <span style="font-size:0.85rem; font-weight:400; color:var(--text-muted);">/ mo or $350/night</span></div>
+            <h3 class="property-title">The Grand Coastal Villa</h3>
+            <div class="property-location">📍 Palm Beach, Florida</div>
+            <div class="property-specs">
+              <span class="spec-item">🛏️ 4 Beds</span>
+              <span class="spec-item">🛁 4.5 Baths</span>
+              <span class="spec-item">📐 3,800 sq ft</span>
+            </div>
+            <button class="btn btn-secondary btn-open-modal" style="width:100%; margin-top:auto;">Schedule Tour</button>
+          </div>
+        </div>
+
+        <!-- Property 2 -->
+        <div class="property-card" data-category="long-term">
+          <div class="property-thumb">
+            <img src="prop2.jpg" alt="High-Rise Penthouse">
+            <span class="property-status-tag">🔑 Long-Term Leased</span>
+          </div>
+          <div class="property-body">
+            <div class="property-price">$4,200 <span style="font-size:0.85rem; font-weight:400; color:var(--text-muted);">/ mo</span></div>
+            <h3 class="property-title">Skyline Luxury Penthouse</h3>
+            <div class="property-location">📍 Brickell, Miami, FL</div>
+            <div class="property-specs">
+              <span class="spec-item">🛏️ 2 Beds</span>
+              <span class="spec-item">🛁 2 Baths</span>
+              <span class="spec-item">📐 1,950 sq ft</span>
+            </div>
+            <button class="btn btn-secondary btn-open-modal" style="width:100%; margin-top:auto;">Inquire Property</button>
+          </div>
+        </div>
+
+        <!-- Property 3 -->
+        <div class="property-card" data-category="commercial">
+          <div class="property-thumb">
+            <img src="prop3.jpg" alt="Modern Townhouse">
+            <span class="property-status-tag">🔑 Maintenance & Clean</span>
+          </div>
+          <div class="property-body">
+            <div class="property-price">$3,400 <span style="font-size:0.85rem; font-weight:400; color:var(--text-muted);">/ mo</span></div>
+            <h3 class="property-title">The Meridian Executive Townhome</h3>
+            <div class="property-location">📍 Fort Lauderdale, FL</div>
+            <div class="property-specs">
+              <span class="spec-item">🛏️ 3 Beds</span>
+              <span class="spec-item">🛁 2.5 Baths</span>
+              <span class="spec-item">📐 2,200 sq ft</span>
+            </div>
+            <button class="btn btn-secondary btn-open-modal" style="width:100%; margin-top:auto;">Inquire Property</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Owner & Tenant Portal Preview -->
+  <section id="portal" class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge badge-emerald">PropTech Technology</div>
+        <h2>Interactive Owner & Tenant Portal</h2>
+        <p>Real-time transparency with live financial payouts, inspection reports, and repair tracking.</p>
+      </div>
+
+      <div class="portal-preview-container">
+        <div class="portal-tabs-header">
+          <button class="portal-tab-btn active" data-target="portal-owner">
+            📊 Landlord / Owner Portal
+          </button>
+          <button class="portal-tab-btn" data-target="portal-tenant">
+            🛠️ Tenant Repair Tracker
+          </button>
+        </div>
+
+        <div class="portal-content-body">
+          <!-- Owner Tab -->
+          <div id="portal-owner" class="portal-tab-content">
+            <div class="portal-dash-grid">
+              <div class="dash-kpi-card">
+                <div class="dash-kpi-label">YTD Net Owner Payouts</div>
+                <div class="dash-kpi-val" style="color:var(--accent-emerald-light);">$142,500</div>
+              </div>
+              <div class="dash-kpi-card">
+                <div class="dash-kpi-label">Portfolio Occupancy</div>
+                <div class="dash-kpi-val">100%</div>
+              </div>
+              <div class="dash-kpi-card">
+                <div class="dash-kpi-label">Next Direct Deposit</div>
+                <div class="dash-kpi-val">15th Aug</div>
+              </div>
+              <div class="dash-kpi-card">
+                <div class="dash-kpi-label">Maintenance Reserve</div>
+                <div class="dash-kpi-val">$2,500</div>
+              </div>
+            </div>
+
+            <h4 style="margin-bottom:0.8rem;">Recent Owner Financial Disbursements</h4>
+            <table class="portal-table">
+              <thead>
+                <tr>
+                  <th>Property</th>
+                  <th>Type</th>
+                  <th>Gross Rent</th>
+                  <th>Viola Fee (8%)</th>
+                  <th>Net Payout</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Grand Coastal Villa</td>
+                  <td>Airbnb Payout</td>
+                  <td>$7,200.00</td>
+                  <td>$1,080.00</td>
+                  <td>$6,120.00</td>
+                  <td><span class="badge badge-emerald">PAID</span></td>
+                </tr>
+                <tr>
+                  <td>Skyline Penthouse</td>
+                  <td>Monthly Lease</td>
+                  <td>$4,200.00</td>
+                  <td>$336.00</td>
+                  <td>$3,864.00</td>
+                  <td><span class="badge badge-emerald">PAID</span></td>
+                </tr>
+                <tr>
+                  <td>Meridian Townhome</td>
+                  <td>Monthly Lease</td>
+                  <td>$3,400.00</td>
+                  <td>$272.00</td>
+                  <td>$3,128.00</td>
+                  <td><span class="badge badge-emerald">PROCESSING</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Tenant Tab -->
+          <div id="portal-tenant" class="portal-tab-content" style="display:none;">
+            <div class="portal-dash-grid">
+              <div class="dash-kpi-card">
+                <div class="dash-kpi-label">Active Work Orders</div>
+                <div class="dash-kpi-val" style="color:var(--accent-gold-light);">1 Ticket</div>
+              </div>
+              <div class="dash-kpi-card">
+                <div class="dash-kpi-label">Avg Repair Response</div>
+                <div class="dash-kpi-val">18 Mins</div>
+              </div>
+              <div class="dash-kpi-card">
+                <div class="dash-kpi-label">Assigned Technician</div>
+                <div class="dash-kpi-val">Marcus (Viola)</div>
+              </div>
+              <div class="dash-kpi-card">
+                <div class="dash-kpi-label">Next Rent Due</div>
+                <div class="dash-kpi-val">1st Sept</div>
+              </div>
+            </div>
+
+            <h4 style="margin-bottom:0.8rem;">Maintenance Request History</h4>
+            <table class="portal-table">
+              <thead>
+                <tr>
+                  <th>Ticket ID</th>
+                  <th>Service Category</th>
+                  <th>Description</th>
+                  <th>Submitted Date</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#T-9042</td>
+                  <td>Viola Maintain</td>
+                  <td>HVAC Air Filter Replacement & Tune-up</td>
+                  <td>Aug 06, 2026</td>
+                  <td><span class="badge badge-emerald">COMPLETED</span></td>
+                </tr>
+                <tr>
+                  <td>#T-9088</td>
+                  <td>Viola Maintain</td>
+                  <td>Kitchen Faucet Aerator Check</td>
+                  <td>Aug 08, 2026</td>
+                  <td><span class="badge badge-blue">IN PROGRESS (ETA 2:30 PM)</span></td>
+                </tr>
+                <tr>
+                  <td>#T-8921</td>
+                  <td>Viola Clean</td>
+                  <td>Airbnb Pre-Arrival Turnover Sanitation</td>
+                  <td>Aug 04, 2026</td>
+                  <td><span class="badge badge-gold">RESOLVED</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge badge-gold">Got Questions?</div>
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about our management model, fees, and subsidiary structure.</p>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-item active">
+          <div class="faq-question">
+            <span>What is the relationship between Viola Property Management LLC and QuickWiz LLC?</span>
+            <span class="faq-toggle-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Viola Property Management LLC is a wholly owned subsidiary of QuickWiz LLC (holding 100% membership interest). QuickWiz provides administrative oversight, legal structure, and digital technology, while Viola handles operational real estate asset management across its Manage, Maintain, and Clean divisions.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What are your property management fee structures?</span>
+            <span class="faq-toggle-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Our standard full-service residential property management fee is 8% of monthly collected rent. For short-term Airbnb and vacation rentals requiring 24/7 guest communications and dynamic pricing, our fee is 15%. Standalone maintenance-only coverage is available at 5%.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How does Viola Maintain handle emergency repairs?</span>
+            <span class="faq-toggle-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Viola Maintain operates a 24/7 emergency response dispatch line. Tenants and guests can submit urgent requests via phone or the digital portal, and our licensed in-house technicians or verified contractors are dispatched immediately with guaranteed response times.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How quickly can Viola Clean execute Airbnb turnovers?</span>
+            <span class="faq-toggle-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Viola Clean specializes in rapid same-day turnovers between 10:00 AM guest check-out and 3:00 PM check-in. Our specialized teams execute deep cleaning, linen laundering, restocking guest amenities, and inspection verification before the next guest arrives.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Consultation & Proposal Request Form -->
+  <div id="consultation-modal" class="modal-overlay">
+    <div class="modal-card">
+      <button class="modal-close" aria-label="Close modal">×</button>
+      <h3 style="font-size:1.6rem; margin-bottom:0.4rem;">Request Property Management Proposal</h3>
+      <p style="margin-bottom:1.5rem; font-size:0.9rem; color:var(--text-muted);">Connect directly with Viola Property Management & QuickWiz leadership.</p>
+
+      <form id="consultation-form" name="viola-proposal" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="viola-proposal" />
+        <p style="display:none;"><label>Don't fill this out: <input name="bot-field" /></label></p>
+
+        <div class="form-group">
+          <label for="c-name">Full Name</label>
+          <input type="text" id="c-name" name="name" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label for="c-email">Email Address</label>
+          <input type="email" id="c-email" name="email" placeholder="john@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="c-service">Primary Service Needed</label>
+          <select id="c-service" name="service" required>
+            <option value="Full Residential Management (8%)" selected>Full Residential Management (8%)</option>
+            <option value="Airbnb / Vacation Rental Management (15%)">Airbnb / Vacation Rental Management (15%)</option>
+            <option value="Viola Maintain (Repairs & Inspections)">Viola Maintain (Repairs & Inspections)</option>
+            <option value="Viola Clean (Turnover Sanitation)">Viola Clean (Turnover Sanitation)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="c-notes">Property Address or Portfolio Details</label>
+          <textarea id="c-notes" name="notes" rows="3" placeholder="Tell us about your property location, number of units, or current management needs..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%; margin-top:0.4rem;">
+          Submit Proposal Request
+        </button>
+      </form>
+
+      <div id="modal-success" style="display:none; text-align:center; padding:1.8rem 0;">
+        <div style="font-size:3rem; margin-bottom:0.85rem;">🎉</div>
+        <h4 style="font-size:1.4rem; color:var(--accent-emerald-light); margin-bottom:0.4rem;">Proposal Request Submitted!</h4>
+        <p style="font-size:0.9rem; color:var(--text-muted);">Thank you for contacting Viola Property Management LLC. A senior asset manager will contact you within 2 business hours.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <img src="logo.jpg" alt="Viola Logo" style="height:36px;">
+            <div class="brand-title">
+              <span>Viola</span>
+              <span class="brand-subtitle">Property Management</span>
+            </div>
+          </div>
+          <p>Viola Property Management LLC is a wholly owned subsidiary of QuickWiz LLC (100% membership interest). Registered and operating compliant real estate services in Florida.</p>
+        </div>
+
+        <div>
+          <div class="footer-title">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#divisions">Service Divisions</a></li>
+            <li><a href="#estimator">Yield Estimator</a></li>
+            <li><a href="#listings">Managed Assets</a></li>
+            <li><a href="#portal">Owner Portal</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Service Divisions</div>
+          <ul class="footer-links">
+            <li><a href="#divisions">Viola Manage (Leasing)</a></li>
+            <li><a href="#divisions">Viola Maintain (Repairs)</a></li>
+            <li><a href="#divisions">Viola Clean (Turnover)</a></li>
+            <li><a href="#estimator">Fee Structure</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Legal & Parent Co.</div>
+          <ul class="footer-links">
+            <li><a href="https://github.com/Powell561/violapm.git" target="_blank" rel="noopener">GitHub Repository</a></li>
+            <li><a href="mailto:hello@goquickwiz.com">QuickWiz LLC Support</a></li>
+            <li><a href="#faq">Subsidiary Governance</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Viola Property Management LLC & QuickWiz LLC. All rights reserved.</div>
+        <div class="badge badge-emerald">🚀 Deployed & Active</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
